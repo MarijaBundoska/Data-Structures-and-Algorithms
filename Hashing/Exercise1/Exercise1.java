@@ -1,12 +1,4 @@
-// Следните класи веќе се импортирани, не е дозволено копирање на класи овде, директно користете ги како кога се достапни во други локални фајлови:
-
-// CBHT, OBHT, MapEntry, SLLNode веќе се импортирани
 import java.util.Scanner;
-
-// Овде креирајте ги помошните класи за клуч и вредност
-// Исполнете ги барањата од текстот за toString методите
-// Дополнително осигурете се дека вашата клуч класа ќе ги имплементира потребните
-// hashCode и equals методи
 
 class Person {
     String name;
@@ -59,10 +51,8 @@ class Project {
 
 public class Solution {
     public static void main(String[] args) {
-        // Креирајте ја табелата според барањата
         CBHT<Person, Project> table = new CBHT<>(10);
 
-        // Прочитајте ги податоците од влезот и пополнете ја табелата
         Scanner scanner = new Scanner(System.in);
 
         int n = scanner.nextInt();
